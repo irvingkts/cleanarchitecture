@@ -62,6 +62,10 @@ dependencies {
     implementation(libs.hilt.navigation)
     ksp(libs.hilt.compiler)
 
+    //retrofit
+    implementation(libs.retrofit)
+    implementation(libs.retrofit.adapter)
+
     //testing
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)

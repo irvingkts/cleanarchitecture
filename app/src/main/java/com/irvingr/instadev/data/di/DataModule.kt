@@ -12,7 +12,7 @@ import javax.inject.Singleton
 @InstallIn(SingletonComponent::class)
 object DataModule {
     @Provides
-    fun provideAuthRepository(): AuthRepository{
-        return AuthRepositoryImpl()
+    fun provideAuthRepository(api:ApiServices): AuthRepository{
+        return AuthRepositoryImpl(api)
     }
 }
